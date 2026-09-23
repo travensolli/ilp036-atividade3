@@ -1,0 +1,34 @@
+{
+  "name": "ilp036-atividade3",
+  "version": "1.0.0",
+  "description": "Dez exercicios em TypeScript sobre modificadores de acesso, static, polimorfismo com interface e classe abstrata e tratamento de excecoes personalizadas.",
+  "keywords": [
+    "typescript",
+    "poo",
+    "polimorfismo",
+    "excecoes",
+    "modificadores-de-acesso"
+  ],
+  "author": "Gabriel Travensolli",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "um": "tsc && node ./dist/um",
+    "dois": "tsc && node ./dist/dois",
+    "tres": "tsc && node ./dist/tres",
+    "quatro": "tsc && node ./dist/quatro",
+    "cinco": "tsc && node ./dist/cinco",
+    "seis": "tsc && node ./dist/seis",
+    "sete": "tsc && node ./dist/sete",
+    "oito": "tsc && node ./dist/oito",
+    "nove": "tsc && node ./dist/nove",
+    "dez": "tsc && node ./dist/dez"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
